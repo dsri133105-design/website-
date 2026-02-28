@@ -1,0 +1,71 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea Shop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Tea Shop</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Enjoy the Finest Teas</h2>
+        <p>Discover a variety of premium teas from around the world.</p>
+        <img src="https://via.placeholder.com/800x400?text=Tea+Shop" alt="Tea Shop">
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="tea-list">
+            <div class="tea-item">
+                <h3>Green Tea</h3>
+                <p>$5.00</p>
+                <button onclick="addToCart('Green Tea', 5)">Add to Cart</button>
+            </div>
+            <div class="tea-item">
+                <h3>Black Tea</h3>
+                <p>$4.50</p>
+                <button onclick="addToCart('Black Tea', 4.5)">Add to Cart</button>
+            </div>
+            <div class="tea-item">
+                <h3>Oolong Tea</h3>
+                <p>$6.00</p>
+                <button onclick="addToCart('Oolong Tea', 6)">Add to Cart</button>
+            </div>
+            <div class="tea-item">
+                <h3>Herbal Tea</h3>
+                <p>$4.00</p>
+                <button onclick="addToCart('Herbal Tea', 4)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We are passionate about bringing you the best teas sourced from sustainable farms.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@teashop.com</p>
+        <p>Phone: (123) 456-7890</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Tea Shop. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
